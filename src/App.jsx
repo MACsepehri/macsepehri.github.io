@@ -18,8 +18,12 @@ export default function Home() {
         <>
             <Header />
             <Box>
-                <div></div>
-                <div>
+                <div id="header">
+                    <span className="box-header-span active">Interview</span>
+                    <span className="box-header-span diactive">My Life</span>
+                    <span className="box-header-span diactive">Knowladge</span>
+                </div>
+                <div id="content">
                     <h1>
                         Hello, I'm Aryan{" "}
                         <UpToDownLine
