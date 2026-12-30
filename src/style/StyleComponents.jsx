@@ -35,6 +35,9 @@ export const HeaderComponent = styled.header`
     margin-top: 30px;
     display: flex;
     justify-content: space-between;
+    position: fixed;
+    left: 50%;
+    transform: translateX(-50%);
 
     nav a {
         margin: 20px;
@@ -45,4 +48,29 @@ export const HeaderImage = styled.img`
     max-width: 64px;
     max-height: 64px;
     border-radius: 100%;
+`
+
+export const Box = styled.div`
+    width: 600px;
+    height: 400px;
+    border: 2px solid #e0e0e0;
+    background: #eee;
+    border-radius: 30px;
+    position: absolute;
+    top: 50%;
+    right: 50%;
+    transform: translate(50%,-50%);
+
+    div {
+        width: 100%:
+        height: 100%;
+        position: absolute;
+        top: 50%;
+        right: 50%;
+        transform: translate(50%,-50%);
+    }
+`
+
+export const UpToDownLine = styled.span`
+    font-size: 42px;
 `
