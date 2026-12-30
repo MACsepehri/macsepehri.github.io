@@ -6,6 +6,11 @@ export const GlobalStyle = createGlobalStyle`
         src: url('font/font.woff') format('woff');
         font-display: swap;
     }
+    @font-face {
+        font-family: 'FiraCode';
+        src: url('font/code.ttf');
+        font-display: swap;
+    }
     *, *::before, *::after { box-sizing: border-box; font-family: 'IranSans'; color: white; }
     html {
         scroll-snap-type: y proximity;
@@ -24,32 +29,6 @@ export const GlobalStyle = createGlobalStyle`
     }
     a:hover { text-decoration: underline; }
 `;
-
-export const HeaderComponent = styled.header`
-    width: 600px;
-    border-radius: 30px;
-    border: 1px solid rgba(77, 232, 192, 0.4);
-    background: #1a1a22;
-    margin: auto;
-    text-align: center;
-    padding: 30px;
-    margin-top: 30px;
-    display: flex;
-    justify-content: space-between;
-    position: fixed;
-    left: 50%;
-    transform: translateX(-50%);
-
-    nav a {
-        margin: 20px;
-    }
-`
-
-export const HeaderImage = styled.img`
-    max-width: 64px;
-    max-height: 64px;
-    border-radius: 100%;
-`
 
 export const Box = styled.div`
     width: 600px;
@@ -77,19 +56,46 @@ export const Box = styled.div`
         display: flex;
         gap: 30px;
         justify-content: center;
+        margin-top: 10px;
     }
 
     #header span {
         transform: translateY(10px);
         cursor: pointer;
         color: #6b7280;
+        transition: color 200ms ease;
     }
 
     #header .active {
         color: #4de8c0;
     }
+
+    #header .inactive {
+        color: #6b7280;
+    }
+
+    #content pre {
+        white-space: pre-wrap;
+        width: 500px;
+        font-family: 'FiraCode';
+        background: #26262f;
+        padding: 20px;
+        border-radius: 20px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    }
 `
 
 export const UpToDownLine = styled.span`
     font-size: 42px;
+`
+
+export const ImageBox = styled.img`
+    max-width: 80px;
+    max-height: 80px;
+    border-radius: 20px;
+`
+
+export const KnowladgeFlexBox = styled.div`
+    display: flex;
+    gap: 15px;
 `
